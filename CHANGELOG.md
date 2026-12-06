@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.18](https://github.com/domeq/xtb2sure/compare/v0.4.17...v0.4.18) (2026-12-06)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency lint-staged to v17.7.0 ([#46](https://github.com/domeq/xtb2sure/issues/46)) ([4de6b27](https://github.com/domeq/xtb2sure/commit/4de6b27ea11aa804b7ff7b252ec073b6bb40bcda))
+
 ## [0.4.17](https://github.com/domeq/xtb2sure/compare/v0.4.16...v0.4.17) (2026-11-28)
 
 ### Miscellaneous Chores
