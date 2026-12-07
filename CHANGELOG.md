@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.19](https://github.com/domeq/xtb2sure/compare/v0.4.18...v0.4.19) (2026-12-07)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency release-it to v21.2.0 ([#47](https://github.com/domeq/xtb2sure/issues/47)) ([777ab6e](https://github.com/domeq/xtb2sure/commit/777ab6e067e1b12c2981e54f6e911d52ba3d8462))
+
 ## [0.4.18](https://github.com/domeq/xtb2sure/compare/v0.4.17...v0.4.18) (2026-12-06)
 
 ### Miscellaneous Chores
