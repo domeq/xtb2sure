@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.20](https://github.com/domeq/xtb2sure/compare/v0.4.19...v0.4.20) (2026-12-10)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @types/node to v26.6.12 ([#48](https://github.com/domeq/xtb2sure/issues/48)) ([dc66ad9](https://github.com/domeq/xtb2sure/commit/dc66ad9b4dd819efb28967a68c6157e097ede3d5))
+
 ## [0.4.19](https://github.com/domeq/xtb2sure/compare/v0.4.18...v0.4.19) (2026-12-07)
 
 ### Miscellaneous Chores
