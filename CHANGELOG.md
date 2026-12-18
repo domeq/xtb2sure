@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.22](https://github.com/domeq/xtb2sure/compare/v0.4.21...v0.4.22) (2026-12-18)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency typescript to v7.1.2 ([#50](https://github.com/domeq/xtb2sure/issues/50)) ([61e8669](https://github.com/domeq/xtb2sure/commit/61e866967f4070b2f26db0b708f05a9d9d635526))
+
 ## [0.4.21](https://github.com/domeq/xtb2sure/compare/v0.4.20...v0.4.21) (2026-12-16)
 
 ### Miscellaneous Chores
